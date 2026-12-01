@@ -50,7 +50,7 @@ final class CompilatioFolderRepositoryTest extends TestCase
         $folder = (object) ['id' => 'folder-123'];
         $client = $this->createMock(CompilatioClient::class);
         $client->expects(self::once())->method('post')
-            ->with('private/folders', $expectedPayload + ['origin' => 'OJS'], true)
+            ->with('private/folders', $expectedPayload + ['origin' => 'PLG-OJS'], true)
             ->willReturn((object) ['data' => (object) ['folder' => $folder]]);
         $client->expects(self::once())->method('patch')
             ->with('private/folders/folder-123', $expectedPayload, true);

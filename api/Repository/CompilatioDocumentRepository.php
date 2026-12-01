@@ -58,7 +58,7 @@ final class CompilatioDocumentRepository
                 $this->part('title', $document->title),
                 $this->part('folder_id', $document->folderId),
                 $this->part('indexed', $document->indexed ? '1' : '0'),
-                $this->part('origin', 'ojs'),
+                $this->part('origin', 'PLG-OJS'),
                 $this->part('user_notes[description]', $document->description)
             ];
 

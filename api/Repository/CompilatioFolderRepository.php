@@ -55,7 +55,7 @@ class CompilatioFolderRepository
     ): object {
         $payload = [
             'name' => $name,
-            'origin' => 'OJS',
+            'origin' => 'PLG-OJS',
             'thresholds' => [
                 'warning' => $configuration->warningThreshold,
                 'critical' => $configuration->criticalThreshold,
